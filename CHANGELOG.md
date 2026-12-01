@@ -40,7 +40,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changes
 - Changed the S3 URLs used for downloads to use AWS' dual-stack (IPv6 compatible) endpoint.
 
-## [1.16] - 2025-10-01
+## [1.15.1] - 2025-10-01
 ### Changes
 - [all] Substitution filter support, adding compile flag `--with-http_sub_module`
 
